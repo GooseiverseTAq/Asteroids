@@ -1,6 +1,8 @@
+
 import pygame
 from constants import *
 from player import Player
+
 
 def main():
     pygame.init()
@@ -14,9 +16,10 @@ def main():
             if event.type == pygame.QUIT:
                 return
 
+        player.update(dt)
+
         screen.fill("black")
         player.draw(screen)
-
         pygame.display.flip()
 
         # limit the framerate to 60 FPS
